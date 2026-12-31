@@ -1,4 +1,3 @@
-## Hi there 👋
 
 # 💫 About Me:
 College student learning Software and ML Engineering
